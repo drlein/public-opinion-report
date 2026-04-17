@@ -1,0 +1,190 @@
+departments:
+- name: 医药处
+  sources:
+  - name: 医药处默认来源
+    base_url: https://www.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords: []
+- name: 原材料、金属、非金属处
+  sources:
+  - name: 金属非金属矿山
+    base_url: https://www.mnr.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://www.ndrc.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://www.stats.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://www.mee.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://www.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://www.guizhou.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://zrzy.guizhou.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://sthjt.guizhou.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://gxt.guizhou.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://www.baiinfo.com.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://www.oilchem.net
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 金属非金属矿山
+    base_url: https://www.smm.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 金属非金属矿山
+  - name: 铝及铝加工（铝土矿、氧化铝、电解铝、各系列铝合金、铝加工产品、非金属铝基材料）
+    base_url: https://www.aladdiny.com
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 铝及铝加工（铝土矿、氧化铝、电解铝、各系列铝合金、铝加工产品、非金属铝基材料）
+  - name: 磷及磷化工、新能源电池材料产品价格（磷矿、黄磷、磷酸、净化磷酸、磷酸一铵、磷酸二铵、磷酸铁、磷酸铁锂、动力电池、三元正极材料、负极材料、电解液、六氟磷酸锂、电池铝箔、碳酸锂、无水氟化氢）
+    base_url: https://www.100ppi.com
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 磷及磷化工、新能源电池材料产品价格（磷矿、黄磷、磷酸、净化磷酸、磷酸一铵、磷酸二铵、磷酸铁、磷酸铁锂、动力电池、三元正极材料、负极材料、电解液、六氟磷酸锂、电池铝箔、碳酸锂、无水氟化氢）
+  - name: 磷及磷化工、新能源电池材料产品价格（磷矿、黄磷、磷酸、净化磷酸、磷酸一铵、磷酸二铵、磷酸铁、磷酸铁锂、动力电池、三元正极材料、负极材料、电解液、六氟磷酸锂、电池铝箔、碳酸锂、无水氟化氢）
+    base_url: https://www.baiinfo.com
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 磷及磷化工、新能源电池材料产品价格（磷矿、黄磷、磷酸、净化磷酸、磷酸一铵、磷酸二铵、磷酸铁、磷酸铁锂、动力电池、三元正极材料、负极材料、电解液、六氟磷酸锂、电池铝箔、碳酸锂、无水氟化氢）
+  - name: 磷及磷化工、新能源电池材料产品价格（磷矿、黄磷、磷酸、净化磷酸、磷酸一铵、磷酸二铵、磷酸铁、磷酸铁锂、动力电池、三元正极材料、负极材料、电解液、六氟磷酸锂、电池铝箔、碳酸锂、无水氟化氢）
+    base_url: http://www.cbea.com
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 磷及磷化工、新能源电池材料产品价格（磷矿、黄磷、磷酸、净化磷酸、磷酸一铵、磷酸二铵、磷酸铁、磷酸铁锂、动力电池、三元正极材料、负极材料、电解液、六氟磷酸锂、电池铝箔、碳酸锂、无水氟化氢）
+- name: 工业互联网处
+  sources:
+  - name: 电子信息
+    base_url: https://www.miit.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 电子信息
+    - 集成电路
+    - 半导体
+    - 芯片
+    - 光电子
+    - 新型显示
+    - 人工智能
+    - 工业互联网
+    - 5G
+  - name: 电子信息
+    base_url: https://gxt.guizhou.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 电子信息
+  - name: 电子信息
+    base_url: https://www.stats.gov.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 电子信息
+  - name: 电子信息
+    base_url: https://www.ccidgroup.com
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 电子信息
+  - name: 电子信息
+    base_url: https://www.caict.ac.cn
+    source_type: gov
+    list_path: /
+    list_selector: a
+    date_selector: null
+    keywords:
+    - 电子信息

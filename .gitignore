@@ -1,0 +1,68 @@
+# Environment variables (contains sensitive data like passwords)
+.env
+
+# Logs
+logs/
+*.log
+
+# IDE and editor configurations
+.idea/
+.vscode/
+.claude/
+.qoder/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+sheet_content.txt
+*.tmp
+*.bak
+*.swp
+*~
+
+# Excel files
+*.xlsx
+*.xls
