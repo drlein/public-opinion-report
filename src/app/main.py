@@ -28,7 +28,9 @@ def init_db_cmd(log_level: str = typer.Option("INFO", help="Log level")) -> None
 def run_weekly(
     window_start: str = typer.Option("", help="YYYY-MM-DD"),
     window_end: str = typer.Option("", help="YYYY-MM-DD"),
-    dry_run: bool = typer.Option(False, help="Only run dedup and matching flow without DB insert"),
+    dry_run: bool = typer.Option(False, help="Only run crawl and count items without staging write"),
+    channels: str = typer.Option("", help="Comma-separated source channels: news,sentiment,social,short_video"),
+    departments: str = typer.Option("", help="Comma-separated department names to filter (e.g., 医药处,工业互联网处)"),
     log_level: str = typer.Option("INFO", help="Log level"),
 ) -> None:
     setup_logging(log_level)
@@ -40,9 +42,18 @@ def run_weekly(
 
     logger.info("Run weekly started | start=%s end=%s dry_run=%s", start.isoformat(), end.isoformat(), dry_run)
 
+    channel_set = {item.strip().lower() for item in channels.split(",") if item.strip()} if channels else None
+    department_set = {item.strip() for item in departments.split(",") if item.strip()} if departments else None
+
     worker = IngestOrchestrator()
     try:
-        result = worker.run(start, end, dry_run=dry_run)
+        result = worker.run(
+            start, 
+            end, 
+            dry_run=dry_run, 
+            source_channels=channel_set,
+            source_departments=department_set,
+        )
     finally:
         worker.close()
 
